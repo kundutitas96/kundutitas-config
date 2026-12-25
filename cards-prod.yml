@@ -2,7 +2,7 @@ build:
   version: 1.0
 
 cards:
-  message: "Welcome to Cards ms related to PROD APIs"
+  message: "Welcome to Cards ms related to PRODUCTION APIs"
   contactDetails:
     name: "Titas Kundu prod owner"
     email: "kundutitas@gmail.com"
