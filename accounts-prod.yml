@@ -5,7 +5,7 @@ accounts:
   message: "Welcome to Accounts ms related to PROD APIs"
   contactDetails:
     name: "Titas Kundu prod owner"
-    email: "kundutitas@gmail.com"
+    email: "{cipher}8b04fcdee27d9d93401ca0bc5a1db17bb557b075fced1aded1f10d3ef6594b809948a0258a09c6c5c3ff6aca335aa3dc"
   onCallSupport:
     - (555)555-1124
     - (555)523-1135
